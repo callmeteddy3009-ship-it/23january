@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quần Áo Bóng Đá Chính Hãng</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+        }
+        
+        .header {
+            width: 100%;
+            height: 100vh;
+            background-image: url("https://media.bongda.com.vn/news/editor/20251003_072740_4x9izs77.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        
+        .menu-box {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: white;
+            padding: 12px 15px;
+            border-radius: 5px;
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            z-index: 999;
+        }
+        
+        .menu-box i {
+            font-size: 20px;
+            color: #1a3a5f;
+        }
+        
+        .hero-text {
+            position: relative;
+            z-index: 2;
+        }
+        
+        h1 {
+            color: white;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+        
+        .subtitle {
+            color: #4CAF50;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .btn-explore {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: 2px solid #4CAF50;
+        }
+        
+        .btn-explore:hover {
+            background-color: transparent;
+            color: #4CAF50;
+        }
+        
+        .services {
+            display: flex;
+            width: 100%;
+            background-color: #fff;
+        }
+        
+        .service-item {
+            flex: 1;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        
+        .service-item.highlight {
+            background-color: #1a3a5f;
+            color: white;
+        }
+        
+        .service-item h3 {
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: #1a3a5f;
+        }
+        
+        .service-item.highlight h3 {
+            color: white;
+        }
+        
+        .service-item p {
+            line-height: 1.6;
+            font-size: 1rem;
+            color: #666;
+        }
+        
+        .service-item.highlight p {
+            color: #e0e0e0;
+        }
+        
+        .products-section {
+            background-color: #0d1b2a;
+            padding: 80px 10%;
+            color: white;
+            display: flex;
+            gap: 50px;
+        }
+        
+        .products-header {
+            flex: 1;
+        }
+        
+        .check-out {
+            font-family: 'Dancing Script', cursive;
+            color: #4CAF50;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .main-title {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+        
+        .description {
+            line-height: 1.8;
+            color: #adb5bd;
+            margin-bottom: 30px;
+        }
+        
+        .btn-inventory {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 2px solid #4CAF50;
+            color: #4CAF50;
+            text-decoration: none;
+            letter-spacing: 2px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        
+        .btn-inventory:hover {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        .product-list {
+            flex: 2;
+            display: flex;
+            gap: 30px;
+        }
+        
+        .product-item {
+            flex: 1;
+        }
+        
+        .product-img img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+        
+        .product-img img:hover {
+            transform: scale(1.03);
+        }
+        
+        .product-item h4 {
+            font-size: 1.3rem;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        
+        .price {
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        
+        .services-explore {
+            padding: 80px 10%;
+            background-color: #e8f5e9;
+            text-align: center;
+        }
+        
+        .explore-sub {
+            font-family: 'Dancing Script', cursive;
+            color: #1a3a5f;
+            font-size: 2.5rem;
+        }
+        
+        .explore-main {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #1a3a5f;
+        }
+        
+        .services-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        .service-card {
+            flex: 1;
+            max-width: 350px;
+            border: 3px solid #1a3a5f;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card-img img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .card-info {
+            background-color: #1a3a5f;
+            padding: 30px 20px;
+            color: white;
+        }
+        
+        .card-info h4 {
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+        
+        .btn-read-more {
+            display: inline-block;
+            padding: 10px 25px;
+            border: 2px solid white;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        
+        .btn-read-more:hover {
+            background-color: white;
+            color: #1a3a5f;
+        }
+        
+        footer {
+            background-color: #0d1b2a;
+            color: white;
+            text-align: center;
+            padding: 30px 10%;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 20px 0;
+        }
+        
+        .footer-links a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+        
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 992px) {
+            .products-section, .services-container {
+                flex-direction: column;
+            }
+            
+            .product-list {
+                flex-direction: column;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+            }
+            
+            .header {
+                height: 80vh;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="menu-box">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="hero-text">
+            <h3 class="subtitle">Trang phục bóng đá chính hãng</h3>
+            <h1 class="title">MUA CÀNG NHIỀU QUÀ CÀNG KHỦNG</h1>
+            <a href="#products" class="btn-explore">KHÁM PHÁ NGAY</a>
+        </div>
+    </div>
+    
+    <div class="services">
+        <div class="service-item">
+            <h3>CHẤT LƯỢNG CAO</h3>
+            <p>
+                Áo sử dụng chất liệu Polyester cao cấp chuẩn thi đấu chuyên nghiệp, cấu trúc vải caro siêu nhẹ và hệ thống lỗ thoát khí siêu tốc giúp tối ưu sự thoáng mát.
+            </p>
+        </div>
+
+        <div class="service-item highlight">
+            <h3>THIẾT KẾ ĐỘC QUYỀN</h3>
+            <p>
+                Họa tiết đường cắt dứt khoát, phối màu tinh tế tạo hiệu ứng thị giác
+            </p>
+        </div>
+
+        <div class="service-item">
+            <h3>BẢO HÀNH DÀI HẠN</h3>
+            <p>
+                Cam kết bảo hành sản phẩm lên đến 12 tháng, đổi trả trong vòng 30 ngày nếu có lỗi từ nhà sản xuất.
+            </p>
+        </div>
+    </div>
+    
+    <section class="products-section" id="products">
+        <div class="products-header">
+            <h3 class="check-out">Khám phá</h3>
+            <h1 class="main-title">SẢN PHẨM NỔI BẬT</h1>
+            <p class="description">
+                Chúng tôi cung cấp đầy đủ trang phục bóng đá từ áo đấu, quần đùi, tất, giày đến các phụ kiện hỗ trợ. Tất cả đều là hàng chính hãng với giá cả cạnh tranh nhất thị trường.
+            </p>
+            <a href="#" class="btn-inventory">XEM TẤT CẢ SẢN PHẨM</a>
+        </div>
+
+        <div class="product-list">
+            <div class="product-item">
+                <div class="product-img">
+                    <img
+                        src="https://hidosport.vn/wp-content/uploads/2025/08/quan-ao-barcelona-mau-xanh-do-san-nha-2025-2026-hidosport-1.webp"
+                        alt="Áo bóng đá Barcelona"
+                    />
+                </div>
+                <h4>ÁO ĐẤU Barcelona 2025</h4>
+                <span class="price">699.000 VND</span>
+            </div>
+
+            <div class="product-item">
+                <div class="product-img">
+                    <img
+                        src="https://pos.nvncdn.com/3c8244-211061/pc/20250702_7ojdemvR.gif?v=1751422659"
+                        alt="Giày bóng đá Adidas"
+                    />
+                </div>
+                <h4>GIÀY BÓNG ĐÁ ADIDAS</h4>
+                <span class="price">2.499.000 VND</span>
+            </div>
+        </div>
+    </section>
+    
+    <section class="services-explore">
+        <div class="services-title">
+            <h3 class="explore-sub">Dịch vụ</h3>
+            <h1 class="explore-main">CỦA CHÚNG TÔI</h1>
+        </div>
+        <div class="services-container">
+            <div class="service-card">
+                <div class="card-img">
+                    <img
+                        src="https://aressport.vn/wp-content/uploads/2024/12/in-ao-bong-da-tu-thiet-ke-dep-2025.jpg"
+                        alt="Thiết kế áo đội"
+                    />
+                </div>
+                <div class="card-info">
+                    <h4>Thiết kế áo đội riêng</h4>
+                    <a href="#" class="btn-read-more">Tìm hiểu thêm</a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="card-img">
+                    <img
+                        src="https://file.hstatic.net/200000472237/article/shipper-ghn-giao-hang-cho-khach_fc14a6d13f6f4d7dbbf19e88eed8862b.png"
+                        alt="Vận chuyển nhanh"
+                    />
+                </div>
+                <div class="card-info">
+                    <h4>Giao hàng siêu tốc 2h</h4>
+                    <a href="#" class="btn-read-more">Tìm hiểu thêm</a>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="card-img">
+                    <img
+                        src="https://cdn2.tuoitre.vn/thumb_w/480/471584752817336320/2023/7/14/photo-1689322995629-1689322996333752401427.jpg"
+                        alt="Tư vấn chuyên nghiệp"
+                    />
+                </div>
+                <div class="card-info">
+                    <h4>Tư vấn chuyên nghiệp</h4>
+                    <a href="#" class="btn-read-more">Tìm hiểu thêm</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <h3>QUẦN ÁO BÓNG ĐÁ CHÍNH HÃNG</h3>
+        <p>Địa chỉ: 123 Đường Ngọc Mai, Phường Đông Vệ, TP. Thanh Hóa</p>
+        <p>Hotline: 0999 123 456 | Email: info@bongda.vn</p>
+        <div class="footer-links">
+            <a href="#">Trang chủ</a>
+            <a href="#products">Sản phẩm</a>
+            <a href="#">Giới thiệu</a>
+            <a href="#">Liên hệ</a>
+        </div>
+    </footer>
+
+    <script>
+        // Thêm hiệu ứng khi cuộn trang tham khảo
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuBox = document.querySelector('.menu-box');
+            
+            menuBox.addEventListener('click', function() {
+                alert('Menu sẽ được mở ra tại đây!');
+            });
+            
+            // Thêm hiệu ứng mượt khi nhấp vào liên kết thao khảo 
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
